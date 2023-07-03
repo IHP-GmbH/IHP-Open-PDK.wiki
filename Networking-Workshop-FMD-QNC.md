@@ -39,8 +39,8 @@ href="https://www.bmbf.de/bmbf/shareddocs/bekanntmachungen/de/2023/06/2023-06-02
 <td>9:10-9:15</td>
 </tr>
 <tr class="even">
-<td colspan="2"><strong>Introduction FMD-QNC project status and IHP
-OpenPDK Roadmap</strong></td>
+<td colspan="2"><strong><a href="https://github.com/IHP-GmbH/IHP-Open-PDK/files/11935699/Intro_FMD_QNC_Open_PDK_27_June_2023.pdf">
+Introduction FMD-QNC project status and IHP OpenPDK Roadmap</a></strong></td>
 <td><p>Dr. René Scholz</p>
 <p>IHP</p></td>
 <td>9:15-9:35</td>
