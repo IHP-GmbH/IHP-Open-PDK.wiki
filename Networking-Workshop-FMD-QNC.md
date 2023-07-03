@@ -3,7 +3,7 @@
 **OpenPDK, OpenTooling and Open Source Design – An Initiative to Push
 Development**
 
-**27<sup>th</sup> 28<sup>th</sup> of June**
+**27<sup>th</sup> 28<sup>th</sup> of June 2023**
 
 <table>
 <colgroup>
