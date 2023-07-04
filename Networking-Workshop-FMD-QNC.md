@@ -46,8 +46,8 @@ Introduction FMD-QNC project status and IHP OpenPDK Roadmap</a></strong></td>
 <td>9:15-9:35</td>
 </tr>
 <tr class="odd">
-<td colspan="2"><strong>Status OpenPDK and Open Tooling for SG13G2
-BiCMOS technology</strong></td>
+<td colspan="2"><strong><a href="https://github.com/IHP-GmbH/IHP-Open-PDK/files/11947293/openpdk_status_workshop.pdf">
+Status OpenPDK and Open Tooling for SG13G2 BiCMOS technology</a></strong></td>
 <td><p>Sergei Andreev</p>
 <p>IHP</p></td>
 <td>9:35-10:00</td>
