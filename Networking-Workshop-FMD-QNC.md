@@ -181,7 +181,7 @@ Generating DRC and LVS Runsets for KLayout</a></strong></td>
 </tr>
 <tr class="even">
 <td colspan="2"><strong>OpenEMS in open source EDA talk</strong></td>
-<td><p>Jan Taro Svejda</p>
+<td><p>Dr. Jan Taro Svejda</p>
 <p>University of Duisburg-Essen</p></td>
 <td>11:45-12:10</td>
 </tr>
