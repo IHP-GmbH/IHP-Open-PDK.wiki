@@ -53,7 +53,8 @@ Status OpenPDK and Open Tooling for SG13G2 BiCMOS technology</a></strong></td>
 <td>9:35-10:00</td>
 </tr>
 <tr class="even">
-<td colspan="2"><strong>An Ultra-Low-Power High-Density Wireless Biomedical Sensing System</strong></td>
+<td colspan="2"><strong><a href="https://github.com/IHP-GmbH/IHP-Open-PDK/files/11957529/2023_IHP_WS_Pretl_v1.0.pdf">
+An Ultra-Low-Power High-Density Wireless Biomedical Sensing System</a></strong></td>
 <td><p>Prof. Harald Pretl</p>
 <p>Johannes Kepler University Linz</p></td>
 <td>10:00-10:25</td>
