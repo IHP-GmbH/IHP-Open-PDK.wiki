@@ -142,7 +142,8 @@ Köfferlein, Markus Müller, Dr. Korbinian Schreiber</p></td>
 <td colspan="4"><strong>Day 2</strong></td>
 </tr>
 <tr class="even">
-<td colspan="2"><strong>ngspice - status and future developments</strong></td>
+<td colspan="2"><strong><a href="https://github.com/IHP-GmbH/IHP-Open-PDK/files/11966184/ngspice-ihp23-2.pdf">
+ngspice - status and future developments<a></strong></td>
 <td><p>Prof. Holger Vogt</p>
 <p>No Affiliation</p></td>
 <td>9:00-9:25</td>
