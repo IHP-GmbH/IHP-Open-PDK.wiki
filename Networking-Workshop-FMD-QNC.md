@@ -89,7 +89,8 @@ Design-flow approaches for mmWave and sub-THz integrated transceiver circuits fo
 <td>12:20-13:20</td>
 </tr>
 <tr class="even">
-<td colspan="2"><strong>Iguana: An End-to-End Open-Source Linux-capable RISC-V SoC in 130nm CMOS</strong></td>
+<td colspan="2"><strong><a href="https://github.com/IHP-GmbH/IHP-Open-PDK/files/11979719/Iguana_IHP_Workshop_v7.pdf">
+Iguana: An End-to-End Open-Source Linux-capable RISC-V SoC in 130nm CMOS</a></strong></td>
 <td><p>Jannis Schönleber</p>
 <p>Thomas Benz</p>
 <p>ETH Zurich</p></td>
