@@ -214,7 +214,8 @@ Presentation on Revolution EDA</a></strong></td>
 <td>13:25-13:50</td>
 </tr>
 <tr class="odd">
-<td colspan="3">Wrap-up</td>
+<td colspan="3"><strong><a href="https://github.com/IHP-GmbH/IHP-Open-PDK/files/12342039/openpdk_wrap_up_final.pdf">
+Wrap-up</a></strong></td>
 <td>13:50-14:10</td>
 </tr>
 <tr class="even">
