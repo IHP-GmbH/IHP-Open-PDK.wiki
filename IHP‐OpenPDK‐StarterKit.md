@@ -1,5 +1,3 @@
-## IHP Open source PDK Starter Kit
-
 PDKs:
 * SG13G2: https://github.com/IHP-GmbH/IHP-Open-PDK
 * SG13CMOS5L: https://github.com/IHP-GmbH/ihp-sg13cmos5l 
